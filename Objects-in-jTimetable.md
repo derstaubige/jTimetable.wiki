@@ -15,6 +15,9 @@ Different Subjects
 ## course of study | Jahrgang 
 A Course, i.E. Trainees 2022
 
+## studie section | Studienabschnitt
+A Course can have differend studie sections.
+
 ## location | Ort
 If there are multiple locations (not Rooms) where the subject could be lectured, this Object represents the room.
 
