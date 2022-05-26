@@ -15,7 +15,7 @@ Different Subjects
 ## course of study | Jahrgang 
 A Course, i.E. Trainees 2022
 
-## studie section | Studienabschnitt
+## study section | Studienabschnitt
 A Course can have differend studie sections.
 
 ## location | Ort
